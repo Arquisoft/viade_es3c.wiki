@@ -8,3 +8,6 @@
 * Javier Pontón González
 
 ## Decisiones:
+* Gema se encarga de hacer los Issues.
+* Revisar documentación se encargaran: Sara y Javi (Desing decisions), Tania (Runtime View), Guille y Javi(System scope and context), Sonia y Gema (Architecture constraints).
+* Trabajar en el login Tania y Geman.
