@@ -2,12 +2,11 @@
 
 ## Participantes:
 * Tania Mato Martínez
-* Sara García Rodríguez
+* Gema Rico Pozas
 * Sonia Garía Lavandera
 * Guillermo de Leiva Martínez
 * Javier Pontón González
 
 ## Decisiones:
 * Sonia y Javi se encargan de hacer el Login.
-* Tania, Sara, Gema
-* Trabajar en el login Tania y Geman.
+* Tania, Sara, Gema y Guillermo, trabajaran en el modelo de datos y en el diseño interno de la aplicación(pods, SOLID).
