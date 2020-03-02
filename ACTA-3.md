@@ -5,6 +5,7 @@
 * Sonia Garía Lavandera
 * Guillermo de Leiva Martínez
 * Javier Pontón González
+* Gema Rico Pozas
 ## Decisiones:
 * Gema: se encargará de generar el html
 * Solution strategy(4),Design decisions(9),Quality scenarios(10),Technical riks(11), Glossary(12): Javier y Guillermo 
