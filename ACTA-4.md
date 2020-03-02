@@ -5,6 +5,7 @@
 * Sara García Rodríguez
 * Sonia Garía Lavandera
 * Guillermo de Leiva Martínez
+* Gema Rico Pozas
 * Javier Pontón González
 
 ## Decisiones:
