@@ -9,4 +9,6 @@
 * Javier Pontón 
 
 ## Decisiones:
-* Esta semana nuestra prioridad será todo lo relacionado con hacer funcionar la subida y creación de ficheros en el pod.
+* Gema, Tania y Javier se encargan de crear el vocabulario rdf y crear el modelo de dominio.
+* Sara y Sonia se encargan de solucionar los problemas relativos al despliegue de la aplicación con Travis.
+* Guillermo se encarga de listar los amigos.
