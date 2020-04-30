@@ -1,6 +1,5 @@
 ## Monday 02/03/2020
 
-***
 
 ## Participants:
 
@@ -11,7 +10,6 @@
 * Guillermo de Leiva Martinez
 * Javier Ponton Gonzalez
 
-***
 
 ## Decisions:
 1. Sara, Sonia and Javier will investigate React 
