@@ -1,6 +1,5 @@
 # Welcome to the Viade_es3c wiki!
 
-***
 
 ### What can you find in this wiki?
 Here we tried to make a recopilation of our meetings in which we decide and divide the work ahead of us.
