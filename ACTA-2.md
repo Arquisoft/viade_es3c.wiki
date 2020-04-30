@@ -1,14 +1,14 @@
-## Lunes 10/02/2020
+## Monday 02/10/2020
 
-## Participantes:
-* Tania Mato Martínez
-* Sara García Rodríguez
-* Sonia Garía Lavandera
-* Guillermo de Leiva Martínez
-* Javier Pontón González
+## Participants:
+* Tania Mato Martinez
+* Sara Garcia Rodriguez
+* Sonia Garia Lavandera
+* Guillermo de Leiva Martinez
+* Javier Ponton Gonzalez
 
-## Decisiones:
-Se hacen tres equipos para repartirse la documentación:
-* Introductions and goals : Sara y Tania
-* Architecture constraints: Sonia y Gema
-* System scope and context: Guillermo y Javier
+## Decisions:
+Three teams are made to divide up the documentation:
+* Introductions and goals : Sara and Tania
+* Architecture constraints: Sonia and Gema
+* System scope and context: Guillermo and Javier
